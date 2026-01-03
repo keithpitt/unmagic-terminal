@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 require "timeout"
-require "unmagic-color"
+require "unmagic/color"
 
 module Unmagic
   module Terminal
